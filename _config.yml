@@ -21,6 +21,8 @@ sphinx:
       use_issues_button: false
       use_repository_button: false
       home_page_in_toc: true
+    html_context:
+      default_mode: light
     html_show_copyright: false
     mathjax_path: mathjax/tex-mml-chtml.js
     html_static_path: [_static]
