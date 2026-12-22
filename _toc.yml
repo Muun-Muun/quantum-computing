@@ -1,0 +1,10 @@
+format: jb-book
+root: index
+chapters:
+  - file: ch1/index
+    sections:
+      - file: ch1/what-is-quantum-computing
+      - file: ch1/qubit-and-superposition
+      - file: ch1/dirac-notation
+      - file: ch1/measurement
+      - file: ch1/bloch-sphere

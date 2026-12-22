@@ -1,0 +1,16 @@
+/* Navy ink and blue accent, matching the hand-drawn figures */
+html[data-theme="light"] {
+  --pst-color-primary: #2a5bbf;
+  --pst-color-link: #2a5bbf;
+  --pst-color-link-hover: #1c3f8a;
+  --pst-color-text-base: #1f2b45;
+  --pst-color-heading: #1f2b45;
+}
+html[data-theme="dark"] { --pst-color-primary: #8fb1f5; --pst-color-link: #8fb1f5; }
+/* Figures have a white ground, so keep them on a white card in dark mode */
+html[data-theme="dark"] .bd-content figure img { background: #fff; border-radius: 8px; padding: 8px; filter: none; }
+.bd-article h1 { font-size: 2.3rem; }
+.bd-article h2 { font-size: 1.65rem; margin-top: 2.6rem; }
+/* The sidebar already has a search box, so hide the extra bar on wide screens */
+#pst-header { display: none !important; }
+.bd-article a:visited { color: var(--pst-color-link); }
