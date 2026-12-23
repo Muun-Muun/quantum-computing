@@ -13,6 +13,11 @@ kernelspec:
 
 Quantum computing uses effects from quantum mechanics, such as superposition and interference, to do calculations. It's often sold as "a really, really fast computer," but it doesn't speed up everything. To see what actually changes, let's put a bit and a qubit side by side.
 
+:::{admonition} Watch the video
+:class: tip
+Prefer to watch first? [Quantum Computing: Why It's Not Just a Faster Computer](https://youtu.be/49jmMhumUC8) covers the main ideas in about three minutes.
+:::
+
 ## Bits and qubits
 
 A bit is like a light switch. It's on or it's off, and there's nothing in between. A qubit is more like an arrow on a dial, free to point in any direction.
